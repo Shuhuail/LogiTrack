@@ -1,3 +1,4 @@
+![LogiTrack Project Cover](repo-card.png)
 LogiTrack
 Supply Chain & Inventory Analytics Dashboard
 
